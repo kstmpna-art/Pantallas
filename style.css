@@ -1,0 +1,29 @@
+/* Elimina márgenes */
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #000;
+}
+
+/* Grilla de 6 pantallas */
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+    grid-template-rows: repeat(2, 1fr);    /* 2 filas */
+    width: 100vw;
+    height: 100vh;
+    gap: 2px;
+}
+
+/* Cada panel */
+section {
+    overflow: hidden;
+}
+
+/* Los iframes ocupan todo el espacio disponible */
+iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
